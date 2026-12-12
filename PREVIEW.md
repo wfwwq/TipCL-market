@@ -1,3 +1,11 @@
+# 桌面扩展预览
+
+**[查看新的九包预览与匹配启动器（e26807a9）](previews/e26807a9a2df7995e990f74207fd9ea99f0c5818/README.md)** · [构建清单](previews/e26807a9a2df7995e990f74207fd9ea99f0c5818/catalog.json)
+
+新功能仅适配上述预览主程序，并未修改 v1.4.0 发行版。下方保留旧预览的六包说明和原目录；旧版校验路径不变。
+
+---
+
 # TipCL 官方扩展预览
 
 此分支为 [TipCL `7390bac3`](https://github.com/wfwwq/TipCL/commit/7390bac3bc972779aa04bcd9477f5366a1c07490) 的 **扩展市场** 提供六个可选功能包：高级时光机、布局编辑器、动态壁纸、开发工具、MCP 和手机同步。它不替换第三方市场的 `index.json`。

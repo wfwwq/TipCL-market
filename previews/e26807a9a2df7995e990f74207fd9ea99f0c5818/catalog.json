@@ -1,0 +1,586 @@
+{
+  "schema": 1,
+  "channel": "extension-previews",
+  "repository": "wfwwq/TipCL",
+  "sourceCommit": "e26807a9a2df7995e990f74207fd9ea99f0c5818",
+  "sourceTree": "30aca1c1039fb1d0a90c3082063634b023a7c6f9",
+  "extensions": [
+    {
+      "id": "tipcl.devtools",
+      "name": "开发工具",
+      "nameEn": "Developer tools",
+      "version": "1.0.0",
+      "description": "开发、调试扩展，查看日志与运行环境。Avalonia 版还提供模组开发与工坊。",
+      "descriptionEn": "Develop and debug extensions. Includes mod development and Workshop on Avalonia.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "extensions.develop",
+        "tools.local"
+      ]
+    },
+    {
+      "id": "tipcl.instance-icons",
+      "name": "实例图标",
+      "nameEn": "Instance icons",
+      "version": "1.0.0",
+      "description": "为实例库中的每个实例单独选择本地 PNG 或 JPEG 图标，随时恢复默认图标。",
+      "descriptionEn": "Choose a local PNG or JPEG for each instance in the library. Restore the default icon at any time.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "ui.instance-icons"
+      ]
+    },
+    {
+      "id": "tipcl.layout",
+      "name": "布局编辑器",
+      "nameEn": "Layout editor",
+      "version": "1.0.0",
+      "description": "调整页面区块、组件与导航栏，保留原来的布局。",
+      "descriptionEn": "Customize page blocks, widgets and navigation. Existing layouts are preserved.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "ui.layout",
+        "ui.widgets"
+      ]
+    },
+    {
+      "id": "tipcl.mcp",
+      "name": "MCP 连接",
+      "nameEn": "MCP connections",
+      "version": "1.0.0",
+      "description": "本机只读列表服务需每次启动时手动开启。也可临时读取指定 HTTPS 服务上的只读列表。每次请求都需确认。",
+      "descriptionEn": "Start a read-only loopback list service each session, or read a list once from a chosen HTTPS service. Confirm each request.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "launcher.list",
+        "network.loopback",
+        "network.https"
+      ]
+    },
+    {
+      "id": "tipcl.phone-sync",
+      "name": "手机同步",
+      "nameEn": "Phone sync",
+      "version": "1.0.0",
+      "description": "实验性功能。通过手动输入的局域网地址或已授权的 USB 连接配对兼容的手机服务。经逐次确认后可向 AI 发送存档总数及大小。",
+      "descriptionEn": "Experimental. Pair with a compatible phone service over a manually entered LAN address or authorized USB. Confirm each time before sharing world count and total size with AI.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "sync.files",
+        "network.lan",
+        "usb",
+        "assistant.status"
+      ]
+    },
+    {
+      "id": "tipcl.simple-layout",
+      "name": "简洁布局",
+      "nameEn": "Simple layout",
+      "version": "1.0.0",
+      "description": "按页面切换精简的启动、实例库、下载、扩展和设置布局，保留所有操作。",
+      "descriptionEn": "Switch to compact views tailored to Home, Library, Downloads, Extensions and Settings without losing actions.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "ui.simple-layout"
+      ]
+    },
+    {
+      "id": "tipcl.timed-wallpaper",
+      "name": "分时壁纸",
+      "nameEn": "Timed wallpaper",
+      "version": "1.0.0",
+      "description": "按本机时间切换白天和夜间的启动页壁纸，可自选本地图片。",
+      "descriptionEn": "Switch launch backgrounds by local time with your own day and night images.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "ui.appearance"
+      ]
+    },
+    {
+      "id": "tipcl.timemachine",
+      "name": "存档时光机",
+      "nameEn": "Save time machine",
+      "version": "1.0.0",
+      "description": "按操作回看世界变化、预览并回滚，包含伴生记录。普通备份与恢复无需安装。",
+      "descriptionEn": "Review and roll back world changes, including companion journals. Basic backups and restores work without this pack.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "saves.read",
+        "saves.write",
+        "companion"
+      ]
+    },
+    {
+      "id": "tipcl.wallpaper",
+      "name": "壁纸与个性化",
+      "nameEn": "Wallpapers",
+      "version": "1.0.0",
+      "description": "四套动态场景，按本机时间渐变。可调整时段、固定画面或导入自制场景。",
+      "descriptionEn": "Four dynamic scenes with local-time transitions. Adjust times, lock a frame or import a custom scene.",
+      "hostApi": 1,
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "capabilities": [
+        "ui.appearance"
+      ]
+    }
+  ],
+  "builds": [
+    {
+      "platform": "windows-wpf",
+      "target": "wpf",
+      "launcherArtifacts": [
+        "tipcl-windows-wpf"
+      ],
+      "runId": "48950223430",
+      "artifactId": "16606876100",
+      "artifactName": "tipcl-extensions-windows-wpf",
+      "artifactSha256": "fc0d6e94baa1d8e32fdc4e1cf63e91b43594134ace5834f28a0c3d7a6008191d",
+      "catalogSha256": "59c122b35c493fe8af96cefbd1c55895a464d3a46419ca1f90e093ef94da469b",
+      "packs": [
+        {
+          "id": "tipcl.devtools",
+          "version": "1.0.0",
+          "path": "sha256/94bcf33c6a2b8383f5fd1ca732578b277b7fa31bb5af6a65a8db920d4261135c.tipclx",
+          "size": 13276,
+          "sha256": "94bcf33c6a2b8383f5fd1ca732578b277b7fa31bb5af6a65a8db920d4261135c"
+        },
+        {
+          "id": "tipcl.instance-icons",
+          "version": "1.0.0",
+          "path": "sha256/12bbaf4304abf372fa03a96f22c2d8323a593944d463206c63871cc19715d0eb.tipclx",
+          "size": 11584,
+          "sha256": "12bbaf4304abf372fa03a96f22c2d8323a593944d463206c63871cc19715d0eb"
+        },
+        {
+          "id": "tipcl.layout",
+          "version": "1.0.0",
+          "path": "sha256/1be91664a21111efaf5861134868983bce78aa05d176771f77f9fd01ec095530.tipclx",
+          "size": 100995,
+          "sha256": "1be91664a21111efaf5861134868983bce78aa05d176771f77f9fd01ec095530"
+        },
+        {
+          "id": "tipcl.mcp",
+          "version": "1.0.0",
+          "path": "sha256/e5071aab64655e8c03c873c4b4ef82888e8e49fc83b5894aafd643a9bdc376e3.tipclx",
+          "size": 22485,
+          "sha256": "e5071aab64655e8c03c873c4b4ef82888e8e49fc83b5894aafd643a9bdc376e3"
+        },
+        {
+          "id": "tipcl.phone-sync",
+          "version": "1.0.0",
+          "path": "sha256/ff10102c52f86dbe12760435a1229bba79120c293711c3578b5e1d83885b2281.tipclx",
+          "size": 28958,
+          "sha256": "ff10102c52f86dbe12760435a1229bba79120c293711c3578b5e1d83885b2281"
+        },
+        {
+          "id": "tipcl.simple-layout",
+          "version": "1.0.0",
+          "path": "sha256/36908be5b1b78af4d66b93a367fd99e994a163c2505034e1ffff78dd730a3c0c.tipclx",
+          "size": 10202,
+          "sha256": "36908be5b1b78af4d66b93a367fd99e994a163c2505034e1ffff78dd730a3c0c"
+        },
+        {
+          "id": "tipcl.timed-wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/77b46a867f4bb0cfd9cf0fb683f877b301b470f80716b89ea79e510020493c0f.tipclx",
+          "size": 13567,
+          "sha256": "77b46a867f4bb0cfd9cf0fb683f877b301b470f80716b89ea79e510020493c0f"
+        },
+        {
+          "id": "tipcl.timemachine",
+          "version": "1.0.0",
+          "path": "sha256/98e79ab8c3e82eac752421c896c47661af447b97f7a0bf4fa640c995e85efdcd.tipclx",
+          "size": 135471,
+          "sha256": "98e79ab8c3e82eac752421c896c47661af447b97f7a0bf4fa640c995e85efdcd"
+        },
+        {
+          "id": "tipcl.wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/9c5042387298215eba26b0855c81e447ea34cd611bd19c30dc8cc741b131f15d.tipclx",
+          "size": 3319666,
+          "sha256": "9c5042387298215eba26b0855c81e447ea34cd611bd19c30dc8cc741b131f15d"
+        }
+      ]
+    },
+    {
+      "platform": "win-x64",
+      "target": "avalonia",
+      "launcherArtifacts": [
+        "tipcl-win-x64"
+      ],
+      "runId": "48950223418",
+      "artifactId": "16606551491",
+      "artifactName": "tipcl-extensions-win-x64",
+      "artifactSha256": "62696704cf7372e129294c9308855288352274689b40b1efe0b58065c9b0f78d",
+      "catalogSha256": "505921a4d28c50130af97b26c8c25850226bb27c9d04cc22ef680e132c956158",
+      "packs": [
+        {
+          "id": "tipcl.devtools",
+          "version": "1.0.0",
+          "path": "sha256/d5ee1c4a485c0b52f794f8e3fc093179cb8f8ef2f45f23ac25c35ea6238f83ff.tipclx",
+          "size": 103160,
+          "sha256": "d5ee1c4a485c0b52f794f8e3fc093179cb8f8ef2f45f23ac25c35ea6238f83ff"
+        },
+        {
+          "id": "tipcl.instance-icons",
+          "version": "1.0.0",
+          "path": "sha256/6486c17c8a9a010e3c5edfc3d033bc4f34fbddad30f6ff140f343323dd8c5d26.tipclx",
+          "size": 11934,
+          "sha256": "6486c17c8a9a010e3c5edfc3d033bc4f34fbddad30f6ff140f343323dd8c5d26"
+        },
+        {
+          "id": "tipcl.layout",
+          "version": "1.0.0",
+          "path": "sha256/fb1c5d519939d35e6161567544cb51417a65f6ffa5ea69171be77ab591954192.tipclx",
+          "size": 88946,
+          "sha256": "fb1c5d519939d35e6161567544cb51417a65f6ffa5ea69171be77ab591954192"
+        },
+        {
+          "id": "tipcl.mcp",
+          "version": "1.0.0",
+          "path": "sha256/a36aa726cf35deb94ae1b673dab8214dc085929556cc8be12c7b345dafc48efa.tipclx",
+          "size": 28552,
+          "sha256": "a36aa726cf35deb94ae1b673dab8214dc085929556cc8be12c7b345dafc48efa"
+        },
+        {
+          "id": "tipcl.phone-sync",
+          "version": "1.0.0",
+          "path": "sha256/c3a7010cefc07cc6b10e9b795056147b73eaae12c770676ff689526b53fe5f64.tipclx",
+          "size": 30580,
+          "sha256": "c3a7010cefc07cc6b10e9b795056147b73eaae12c770676ff689526b53fe5f64"
+        },
+        {
+          "id": "tipcl.simple-layout",
+          "version": "1.0.0",
+          "path": "sha256/fe897d58da674f3cde5bbfe96a0e73d94694843fe7c462c2925671eca56cbb3b.tipclx",
+          "size": 10649,
+          "sha256": "fe897d58da674f3cde5bbfe96a0e73d94694843fe7c462c2925671eca56cbb3b"
+        },
+        {
+          "id": "tipcl.timed-wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/ad330347c8bb7957d34fd08a3c3c5d32dda35f16bf54e561905ce5a7434e260a.tipclx",
+          "size": 13467,
+          "sha256": "ad330347c8bb7957d34fd08a3c3c5d32dda35f16bf54e561905ce5a7434e260a"
+        },
+        {
+          "id": "tipcl.timemachine",
+          "version": "1.0.0",
+          "path": "sha256/56592989ee2569fd6925350f1d278de1e84db225fdbad2fd9896cc4ad4523074.tipclx",
+          "size": 257873,
+          "sha256": "56592989ee2569fd6925350f1d278de1e84db225fdbad2fd9896cc4ad4523074"
+        },
+        {
+          "id": "tipcl.wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/4c72d6af2c7bfcb842ae57ef03dde641c55896754edb79b3214a3711e8a31821.tipclx",
+          "size": 3311179,
+          "sha256": "4c72d6af2c7bfcb842ae57ef03dde641c55896754edb79b3214a3711e8a31821"
+        }
+      ]
+    },
+    {
+      "platform": "win-arm64",
+      "target": "avalonia",
+      "launcherArtifacts": [
+        "tipcl-win-arm64"
+      ],
+      "runId": "48950223439",
+      "artifactId": "16606298270",
+      "artifactName": "tipcl-extensions-win-arm64",
+      "artifactSha256": "88c61097e9707e1c6eedbabd6a5f6133d88328e1cda501c48242ba450d1bc819",
+      "catalogSha256": "8f4ba47a6c8666943ba0c0b37d7143fe2d2689725ca1b7fb18db86ffdb236474",
+      "packs": [
+        {
+          "id": "tipcl.devtools",
+          "version": "1.0.0",
+          "path": "sha256/d5ee1c4a485c0b52f794f8e3fc093179cb8f8ef2f45f23ac25c35ea6238f83ff.tipclx",
+          "size": 103160,
+          "sha256": "d5ee1c4a485c0b52f794f8e3fc093179cb8f8ef2f45f23ac25c35ea6238f83ff"
+        },
+        {
+          "id": "tipcl.instance-icons",
+          "version": "1.0.0",
+          "path": "sha256/6486c17c8a9a010e3c5edfc3d033bc4f34fbddad30f6ff140f343323dd8c5d26.tipclx",
+          "size": 11934,
+          "sha256": "6486c17c8a9a010e3c5edfc3d033bc4f34fbddad30f6ff140f343323dd8c5d26"
+        },
+        {
+          "id": "tipcl.layout",
+          "version": "1.0.0",
+          "path": "sha256/fb1c5d519939d35e6161567544cb51417a65f6ffa5ea69171be77ab591954192.tipclx",
+          "size": 88946,
+          "sha256": "fb1c5d519939d35e6161567544cb51417a65f6ffa5ea69171be77ab591954192"
+        },
+        {
+          "id": "tipcl.mcp",
+          "version": "1.0.0",
+          "path": "sha256/a36aa726cf35deb94ae1b673dab8214dc085929556cc8be12c7b345dafc48efa.tipclx",
+          "size": 28552,
+          "sha256": "a36aa726cf35deb94ae1b673dab8214dc085929556cc8be12c7b345dafc48efa"
+        },
+        {
+          "id": "tipcl.phone-sync",
+          "version": "1.0.0",
+          "path": "sha256/c3a7010cefc07cc6b10e9b795056147b73eaae12c770676ff689526b53fe5f64.tipclx",
+          "size": 30580,
+          "sha256": "c3a7010cefc07cc6b10e9b795056147b73eaae12c770676ff689526b53fe5f64"
+        },
+        {
+          "id": "tipcl.simple-layout",
+          "version": "1.0.0",
+          "path": "sha256/fe897d58da674f3cde5bbfe96a0e73d94694843fe7c462c2925671eca56cbb3b.tipclx",
+          "size": 10649,
+          "sha256": "fe897d58da674f3cde5bbfe96a0e73d94694843fe7c462c2925671eca56cbb3b"
+        },
+        {
+          "id": "tipcl.timed-wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/ad330347c8bb7957d34fd08a3c3c5d32dda35f16bf54e561905ce5a7434e260a.tipclx",
+          "size": 13467,
+          "sha256": "ad330347c8bb7957d34fd08a3c3c5d32dda35f16bf54e561905ce5a7434e260a"
+        },
+        {
+          "id": "tipcl.timemachine",
+          "version": "1.0.0",
+          "path": "sha256/56592989ee2569fd6925350f1d278de1e84db225fdbad2fd9896cc4ad4523074.tipclx",
+          "size": 257873,
+          "sha256": "56592989ee2569fd6925350f1d278de1e84db225fdbad2fd9896cc4ad4523074"
+        },
+        {
+          "id": "tipcl.wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/4c72d6af2c7bfcb842ae57ef03dde641c55896754edb79b3214a3711e8a31821.tipclx",
+          "size": 3311179,
+          "sha256": "4c72d6af2c7bfcb842ae57ef03dde641c55896754edb79b3214a3711e8a31821"
+        }
+      ]
+    },
+    {
+      "platform": "linux-x64",
+      "target": "avalonia",
+      "launcherArtifacts": [
+        "tipcl-linux-x64"
+      ],
+      "runId": "48950223418",
+      "artifactId": "16606153541",
+      "artifactName": "tipcl-extensions-linux-x64",
+      "artifactSha256": "4ead9bd313190f2c1b17b17195d52ed0cdff1c5cd4145cafbb0ef2ad109580e8",
+      "catalogSha256": "599c11edaaf89426fc7023a52e07f9ae68e3b098aaca96270605b33e3dbfa5b8",
+      "packs": [
+        {
+          "id": "tipcl.devtools",
+          "version": "1.0.0",
+          "path": "sha256/01597e0ba0c6cc8c5971059866045be036b846c2b7a0b367db084da172f8e782.tipclx",
+          "size": 103158,
+          "sha256": "01597e0ba0c6cc8c5971059866045be036b846c2b7a0b367db084da172f8e782"
+        },
+        {
+          "id": "tipcl.instance-icons",
+          "version": "1.0.0",
+          "path": "sha256/0aa5e7cedacae914a9e34e50db53b6e7a4dc760feb95111ebfa14f8450cf7ca2.tipclx",
+          "size": 11950,
+          "sha256": "0aa5e7cedacae914a9e34e50db53b6e7a4dc760feb95111ebfa14f8450cf7ca2"
+        },
+        {
+          "id": "tipcl.layout",
+          "version": "1.0.0",
+          "path": "sha256/a46a7eb11ec25311d2c8e17704d48dd8eebd8d19726d8d5643a0ee162fe8bf5b.tipclx",
+          "size": 88959,
+          "sha256": "a46a7eb11ec25311d2c8e17704d48dd8eebd8d19726d8d5643a0ee162fe8bf5b"
+        },
+        {
+          "id": "tipcl.mcp",
+          "version": "1.0.0",
+          "path": "sha256/0a89dfb952f5f3025432944768d0700a18cc98aabc4c8be43a41dc54af39c389.tipclx",
+          "size": 28561,
+          "sha256": "0a89dfb952f5f3025432944768d0700a18cc98aabc4c8be43a41dc54af39c389"
+        },
+        {
+          "id": "tipcl.phone-sync",
+          "version": "1.0.0",
+          "path": "sha256/08c1db6761f17561d8a541bc12b67605669561c0ea40e8e079695f556734e396.tipclx",
+          "size": 30596,
+          "sha256": "08c1db6761f17561d8a541bc12b67605669561c0ea40e8e079695f556734e396"
+        },
+        {
+          "id": "tipcl.simple-layout",
+          "version": "1.0.0",
+          "path": "sha256/eb77143d139fc2d5184526aa973f4fa2b64fab500a46d8d7d712875aaa42c1fd.tipclx",
+          "size": 10655,
+          "sha256": "eb77143d139fc2d5184526aa973f4fa2b64fab500a46d8d7d712875aaa42c1fd"
+        },
+        {
+          "id": "tipcl.timed-wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/8be19b553da1983eedb4c570b83ba566eee70e2d6d34456dd0929c9d6fcb595e.tipclx",
+          "size": 13473,
+          "sha256": "8be19b553da1983eedb4c570b83ba566eee70e2d6d34456dd0929c9d6fcb595e"
+        },
+        {
+          "id": "tipcl.timemachine",
+          "version": "1.0.0",
+          "path": "sha256/559ccb0c457b8e4e9c7919529bf317db99e2b44417700f7b20b5e2e2ce337a65.tipclx",
+          "size": 257890,
+          "sha256": "559ccb0c457b8e4e9c7919529bf317db99e2b44417700f7b20b5e2e2ce337a65"
+        },
+        {
+          "id": "tipcl.wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/ad27b22a5e8f025151da22d65aaa4c068accdbc10e0b60507b43f4bb1fad767e.tipclx",
+          "size": 3311190,
+          "sha256": "ad27b22a5e8f025151da22d65aaa4c068accdbc10e0b60507b43f4bb1fad767e"
+        }
+      ]
+    },
+    {
+      "platform": "macos",
+      "target": "avalonia",
+      "launcherArtifacts": [
+        "tipcl-macos-arm64",
+        "tipcl-macos-x64"
+      ],
+      "runId": "48950223409",
+      "artifactId": "16606716962",
+      "artifactName": "tipcl-extensions-macos",
+      "artifactSha256": "b771d7345635dea66ddc214768b9f8704de3b1dad722a0165c71b864240fc96d",
+      "catalogSha256": "e2400d8f183eef6ae1b66ab8b9ec5168e88ec2936157726534470dcd062ca616",
+      "packs": [
+        {
+          "id": "tipcl.devtools",
+          "version": "1.0.0",
+          "path": "sha256/26937cae27ade222b0b29a0990172cea57fbec9835c11a3131c4866a82263752.tipclx",
+          "size": 103160,
+          "sha256": "26937cae27ade222b0b29a0990172cea57fbec9835c11a3131c4866a82263752"
+        },
+        {
+          "id": "tipcl.instance-icons",
+          "version": "1.0.0",
+          "path": "sha256/9268d5cd4036c8a2f0ce115fdda433ba37bf0c9ed1624108872a4aca435ecaf0.tipclx",
+          "size": 11946,
+          "sha256": "9268d5cd4036c8a2f0ce115fdda433ba37bf0c9ed1624108872a4aca435ecaf0"
+        },
+        {
+          "id": "tipcl.layout",
+          "version": "1.0.0",
+          "path": "sha256/bc5fb880ffb3e7543a8f38cb15d98e746bbb2bba7eca2fff9397166c5f0ebf98.tipclx",
+          "size": 88961,
+          "sha256": "bc5fb880ffb3e7543a8f38cb15d98e746bbb2bba7eca2fff9397166c5f0ebf98"
+        },
+        {
+          "id": "tipcl.mcp",
+          "version": "1.0.0",
+          "path": "sha256/c2a77fc342363ece75d4d7161c05f9f572068902107dee456ad5ec57ea0a0638.tipclx",
+          "size": 28559,
+          "sha256": "c2a77fc342363ece75d4d7161c05f9f572068902107dee456ad5ec57ea0a0638"
+        },
+        {
+          "id": "tipcl.phone-sync",
+          "version": "1.0.0",
+          "path": "sha256/b5435f0f734e6cab503e8ec0f11e9f8dbd2f3fbdad763734481a38d58659a69f.tipclx",
+          "size": 30599,
+          "sha256": "b5435f0f734e6cab503e8ec0f11e9f8dbd2f3fbdad763734481a38d58659a69f"
+        },
+        {
+          "id": "tipcl.simple-layout",
+          "version": "1.0.0",
+          "path": "sha256/d449eac5f2eafec7e55063d5d3f1b7eca47fafb4f5f1ec0ad416ce8397ceb05e.tipclx",
+          "size": 10656,
+          "sha256": "d449eac5f2eafec7e55063d5d3f1b7eca47fafb4f5f1ec0ad416ce8397ceb05e"
+        },
+        {
+          "id": "tipcl.timed-wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/efdea45a0d43b258916fd2c47a3cd8788e68a75ed19f670e85c0ef4543a8e0a0.tipclx",
+          "size": 13474,
+          "sha256": "efdea45a0d43b258916fd2c47a3cd8788e68a75ed19f670e85c0ef4543a8e0a0"
+        },
+        {
+          "id": "tipcl.timemachine",
+          "version": "1.0.0",
+          "path": "sha256/410615a79a8a63e4f88aace1fb59bd9da9e235ba92ab8404d0cc78cdd25694a7.tipclx",
+          "size": 257889,
+          "sha256": "410615a79a8a63e4f88aace1fb59bd9da9e235ba92ab8404d0cc78cdd25694a7"
+        },
+        {
+          "id": "tipcl.wallpaper",
+          "version": "1.0.0",
+          "path": "sha256/4b6bc3926703bc89eb929216e20bcd45c1300926507c8d2a8e9ded4a66b48614.tipclx",
+          "size": 3311190,
+          "sha256": "4b6bc3926703bc89eb929216e20bcd45c1300926507c8d2a8e9ded4a66b48614"
+        }
+      ]
+    }
+  ]
+}
