@@ -24,3 +24,5 @@
 | 壁纸与个性化 | [跨平台版](https://raw.githubusercontent.com/wfwwq/TipCL-market/main/official/v1.4.0/tipcl.wallpaper-1.0.1-avalonia.tipclx) | [WPF](https://raw.githubusercontent.com/wfwwq/TipCL-market/main/official/v1.4.0/tipcl.wallpaper-1.0.1-wpf.tipclx) |
 
 [匹配源码](https://github.com/wfwwq/TipCL/tree/2a957e2e6a53dd724633f7b8cc2d055f1649eb88) · [发行版](https://github.com/wfwwq/TipCL/releases/tag/v1.4.0) · [校验和](https://github.com/wfwwq/TipCL/releases/download/v1.4.0/SHA256SUMS)
+
+原版只有六项官方扩展？请使用[旧版 1.0.0 扩展存档](legacy/)。

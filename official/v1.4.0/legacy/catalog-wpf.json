@@ -1,0 +1,158 @@
+{
+  "packs": [
+    {
+      "capabilities": [
+        "extensions.develop",
+        "tools.local"
+      ],
+      "description": "开发、调试扩展，查看日志与运行环境。Avalonia 版还提供模组开发与工坊。",
+      "descriptionEn": "Develop and debug extensions. Includes mod development and Workshop on Avalonia.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.devtools-1.0.0-wpf.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.devtools",
+      "name": "开发工具",
+      "nameEn": "Developer tools",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "a9cc32a5ed74dfe9468cc41784f259b32f350f9f25bf53f94be4c7de1ed039f3",
+      "size": 13273,
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "ui.layout",
+        "ui.widgets"
+      ],
+      "description": "调整页面区块、组件与导航栏，保留原来的布局。",
+      "descriptionEn": "Customize page blocks, widgets and navigation. Existing layouts are preserved.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.layout-1.0.0-wpf.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.layout",
+      "name": "布局编辑器",
+      "nameEn": "Layout editor",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "eed6116ab218197c8c564bd37833720c702d13f424c3254c6f25ff108e2566b1",
+      "size": 100990,
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "launcher.list",
+        "network.loopback",
+        "network.https"
+      ],
+      "description": "本机只读列表服务需每次启动时手动开启。也可临时读取指定 HTTPS 服务上的只读列表。每次请求都需确认。",
+      "descriptionEn": "Start a read-only loopback list service each session, or read a list once from a chosen HTTPS service. Confirm each request.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.mcp-1.0.0-wpf.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.mcp",
+      "name": "MCP 连接",
+      "nameEn": "MCP connections",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "b418abf9b0f429e1be35be2a752fa6f740318f92cf1e9593d1f13e770c955519",
+      "size": 22291,
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "sync.files",
+        "network.lan",
+        "usb",
+        "assistant.status"
+      ],
+      "description": "实验性功能。通过手动输入的局域网地址或已授权的 USB 连接配对兼容的手机服务。经逐次确认后可向 AI 发送存档总数及大小。",
+      "descriptionEn": "Experimental. Pair with a compatible phone service over a manually entered LAN address or authorized USB. Confirm each time before sharing world count and total size with AI.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.phone-sync-1.0.0-wpf.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.phone-sync",
+      "name": "手机同步",
+      "nameEn": "Phone sync",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "81a7313ec6ca975940d38a61b368240cec74c7b9938190a5ab9687655342750e",
+      "size": 28693,
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "saves.read",
+        "saves.write",
+        "companion"
+      ],
+      "description": "按操作回看世界变化、预览并回滚，包含伴生记录。普通备份与恢复无需安装。",
+      "descriptionEn": "Review and roll back world changes, including companion journals. Basic backups and restores work without this pack.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.timemachine-1.0.0-wpf.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.timemachine",
+      "name": "存档时光机",
+      "nameEn": "Save time machine",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "3b8cc9bf8569d77b9b133813921fe7f038045130532686889a147e5bd216a003",
+      "size": 135464,
+      "version": "1.0.0"
+    },
+    {
+      "capabilities": [
+        "ui.appearance"
+      ],
+      "description": "选择背景与壁纸，管理桌面外观。",
+      "descriptionEn": "Choose backgrounds and customize the launcher’s appearance.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.wallpaper-1.0.0-wpf.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.wallpaper",
+      "name": "壁纸与个性化",
+      "nameEn": "Wallpapers",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "fdc340f5268d7116c653c038e027a8a86ca7974ad51df436b9ea7f8a199ca2ae",
+      "size": 3318962,
+      "version": "1.0.0"
+    }
+  ],
+  "preview": false,
+  "releaseTag": "v1.4.0",
+  "repository": "wfwwq/TipCL",
+  "runId": "48942265836",
+  "schema": 1,
+  "sourceCommit": "697d8384b0b1895697b0b320c445f7eba8cb93a3",
+  "target": "wpf"
+}
