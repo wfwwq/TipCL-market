@@ -1,0 +1,227 @@
+{
+  "packs": [
+    {
+      "capabilities": [
+        "extensions.develop",
+        "tools.local"
+      ],
+      "description": "开发、调试扩展，查看日志与运行环境。Avalonia 版还提供模组开发与工坊。",
+      "descriptionEn": "Develop and debug extensions. Includes mod development and Workshop on Avalonia.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.devtools-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.devtools",
+      "name": "开发工具",
+      "nameEn": "Developer tools",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "cae2a7436b959e642ed71916a635a3b2f2f6432b05986c1973003152ae6bac92",
+      "size": 103167,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "ui.instance-icons"
+      ],
+      "description": "为实例库中的每个实例单独选择本地 PNG 或 JPEG 图标，随时恢复默认图标。",
+      "descriptionEn": "Choose a local PNG or JPEG for each instance in the library. Restore the default icon at any time.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.instance-icons-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.instance-icons",
+      "name": "实例图标",
+      "nameEn": "Instance icons",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "f6973e2c187384e19c08d97e54d95433e600f9b0aba0e834fcef1495fd6fc2f8",
+      "size": 11956,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "ui.layout",
+        "ui.widgets"
+      ],
+      "description": "调整页面区块、组件与导航栏，保留原来的布局。",
+      "descriptionEn": "Customize page blocks, widgets and navigation. Existing layouts are preserved.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.layout-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.layout",
+      "name": "布局编辑器",
+      "nameEn": "Layout editor",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "55cd66e64d3480c10553e2485dd4114c5c83f3e4bbc9e0fda14ad881b3583331",
+      "size": 88971,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "launcher.list",
+        "network.loopback",
+        "network.https"
+      ],
+      "description": "本机只读列表服务需每次启动时手动开启。也可临时读取指定 HTTPS 服务上的只读列表。每次请求都需确认。",
+      "descriptionEn": "Start a read-only loopback list service each session, or read a list once from a chosen HTTPS service. Confirm each request.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.mcp-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.mcp",
+      "name": "MCP 连接",
+      "nameEn": "MCP connections",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "099d747dae9e506e57a9befb2893abeb2cfb33fd6782e0db09d50b65eaccc759",
+      "size": 28577,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "sync.files",
+        "network.lan",
+        "usb",
+        "assistant.status"
+      ],
+      "description": "实验性功能。通过手动输入的局域网地址或已授权的 USB 连接配对兼容的手机服务。经逐次确认后可向 AI 发送存档总数及大小。",
+      "descriptionEn": "Experimental. Pair with a compatible phone service over a manually entered LAN address or authorized USB. Confirm each time before sharing world count and total size with AI.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.phone-sync-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.phone-sync",
+      "name": "手机同步",
+      "nameEn": "Phone sync",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "078dc278c8f0953cd008dc3db93d41ee38abd0afc3c94cbda3f7a041534099a9",
+      "size": 30609,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "ui.simple-layout"
+      ],
+      "description": "按页面切换精简的启动、实例库、下载、扩展和设置布局，保留所有操作。",
+      "descriptionEn": "Switch to compact views tailored to Home, Library, Downloads, Extensions and Settings without losing actions.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.simple-layout-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.simple-layout",
+      "name": "简洁布局",
+      "nameEn": "Simple layout",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "60f0680d4f6aa46ff89277a118be420e1826d3d15ad933dbb822736eb21c3400",
+      "size": 10670,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "ui.appearance"
+      ],
+      "description": "按本机时间切换白天和夜间的启动页壁纸，可自选本地图片。",
+      "descriptionEn": "Switch launch backgrounds by local time with your own day and night images.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.timed-wallpaper-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.timed-wallpaper",
+      "name": "分时壁纸",
+      "nameEn": "Timed wallpaper",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "1b4d6eb942627b5a62d8fae5b24b0916be6b0779f74cc0e542f0fa15d8d67990",
+      "size": 13480,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "saves.read",
+        "saves.write",
+        "companion"
+      ],
+      "description": "按操作回看世界变化、预览并回滚，包含伴生记录。普通备份与恢复无需安装。",
+      "descriptionEn": "Review and roll back world changes, including companion journals. Basic backups and restores work without this pack.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.timemachine-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.timemachine",
+      "name": "存档时光机",
+      "nameEn": "Save time machine",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "85108673242ff794d9f960b413c2fbcc75545b921e923374fce8796b5c9798f9",
+      "size": 257902,
+      "version": "1.0.1"
+    },
+    {
+      "capabilities": [
+        "ui.appearance"
+      ],
+      "description": "四套动态场景，按本机时间渐变。可调整时段、固定画面或导入自制场景。",
+      "descriptionEn": "Four dynamic scenes with local-time transitions. Adjust times, lock a frame or import a custom scene.",
+      "engines": {
+        "tipcl": ">=1.4.0 <2.0.0"
+      },
+      "file": "tipcl.wallpaper-1.0.1-avalonia.tipclx",
+      "hostApi": 1,
+      "id": "tipcl.wallpaper",
+      "name": "壁纸与个性化",
+      "nameEn": "Wallpapers",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "sha256": "544f29efa36512e3fd7dbb136f309f2e96b82eadb651c814ab37db0953e73603",
+      "size": 3311203,
+      "version": "1.0.1"
+    }
+  ],
+  "preview": false,
+  "releaseTag": "v1.4.0",
+  "repository": "wfwwq/TipCL",
+  "runId": "48955731049",
+  "schema": 1,
+  "sourceCommit": "2a957e2e6a53dd724633f7b8cc2d055f1649eb88",
+  "target": "avalonia"
+}
