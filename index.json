@@ -31,6 +31,32 @@
         "sha256": "0460ed948c2b09d2540ffa6bedfb36e5d1f9d29a859f789426051807f080e3dd",
         "size": 19683405
       }
+    },
+    {
+      "id": "tipcl.skin-editor",
+      "name": "皮肤工坊",
+      "version": "1.0.0",
+      "author": "TipCL",
+      "runtime": "node",
+      "engines": {
+        "tipcl": ">=1.4.0",
+        "node": ">=22"
+      },
+      "permissions": [
+        "ui"
+      ],
+      "tags": [
+        "个性化",
+        "皮肤"
+      ],
+      "description": "在正背面或展开图上绘制 64×64 Minecraft 皮肤，支持双层、取色、撤销和 Steve / Alex 臂型。",
+      "longDescription": "需要 Node.js 22 或更高版本。启用后，在扩展页工具栏点「画皮肤」。可导入本地 64×64 PNG，也可从示例或纯色底稿开始。关闭前请导出 PNG，再到「账号 → 离线账号 → 皮肤」中选择图片、选好相同臂型并保存。扩展不读取账号或上传图片。",
+      "verified": true,
+      "download": {
+        "url": "https://raw.githubusercontent.com/wfwwq/TipCL-market/505cd612b28303e606ff63c168a982a5c6a19c14/plugins/tipcl.skin-editor/tipcl.skin-editor-1.0.0.zip",
+        "sha256": "d9294100fc585715fa744dab489eed512ca5952e3f70e40bb8463142dde763a0",
+        "size": 8884
+      }
     }
   ]
 }
